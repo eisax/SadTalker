@@ -58,6 +58,8 @@ def sadtalker_demo(checkpoint_path='checkpoints', config_path='src/config', warp
                                 if sys.platform != 'win32' and not in_webui:
                                     with gr.Accordion('Generate Audio From TTS', open=False):
                                         from src.utils.text2speech import TTSTalker
+import utils.transport
+import utils.session
                                         tts_talker = TTSTalker()
                                         with gr.Column(variant='panel'):
                                             input_text = gr.Textbox(label="Generating audio from text", lines=5, placeholder="please enter some text here, we genreate the audio from text using @Coqui.ai TTS.")
